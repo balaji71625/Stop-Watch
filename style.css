@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+
+*{
+    background: #edeaff;
+    font-family: "Courier Prime", monospace;
+
+
+}
+
+body{
+    min-height: 100vh;
+    background: #0f172a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@keyframes gradientBG{
+    0%{ background-position: 0% 50%; }
+    50%{ background-position: 100% 50%; }
+    100%{ background-position: 0% 50%; }
+}
+
+.Stop-Watch{
+    width: 90%;
+    max-width: 600px;
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 40px 0 ;
+    /* color: #f8fafc; */
+    
+    margin: 200px auto 0;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.18);
+
+
+}
+
+.stop-Watch h1{
+    margin-top: 60px;
+    font-size: 64px;
+    font-weight: 300;
+
+}
+
+.buttons{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.buttons img{
+    width: 50px;
+    margin: 0 20px;
+    cursor: pointer;
+}
+
+.buttons img:nth-child(2){
+    width: 80px;
+}
